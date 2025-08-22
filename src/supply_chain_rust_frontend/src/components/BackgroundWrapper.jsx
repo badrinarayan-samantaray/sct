@@ -1,14 +1,11 @@
 import React from "react";
-import bgVideo from "../assets/VID_20240506_172609331 (1).mp4";
 import logo from "../assets/Screenshot_2025-07-05_203645-removebg-preview.png";
 import { Link } from "react-router-dom";
 
 const BackgroundWrapper = ({ children }) => {
   return (
     <div className="background-wrapper">
-      <video autoPlay muted loop className="background-video">
-        <source src={bgVideo} type="video/mp4" />
-      </video>
+      
       <div className="overlay"></div>
 
       <header className="header">
